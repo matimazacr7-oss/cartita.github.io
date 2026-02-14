@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💌 Cartas de Amor</title>
+  <meta name="description" content="App de cartas románticas" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fuentes elegantes de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ============================== -->
+  <!-- PÁGINA 1: LOGIN                -->
+  <!-- ============================== -->
+  <section id="pagina-login" class="pagina activa">
+    <div class="contenedor-login">
+      <!-- Corazón animado -->
+      <div class="corazon-login">💗</div>
+      <h1 class="titulo-cursivo">
+        Feliz San Valentín<br>
+        amor de mi vida
+      </h1>
+      
+      <p class="subtitulo">
+        💗 Tengo esto para vos 💗<br>
+        🌼🧚🏼✨💖💗💖💝💖💗🧚🏼🌼🌼🧚🏼✨💖💗💖💝💖💗
+        Ingresá la contraseña para continuar
+      </p>
+      
+    
+      <form id="form-login" class="formulario">
+        <input type="password" id="input-login" placeholder="Contraseña..." class="campo-texto" />
+        <p id="error-login" class="mensaje-error oculto">Contraseña incorrecta 💔</p>
+        <button type="submit" class="boton-principal">💗 Entrar 💗</button>
+      </form>
+    </div>
+  </section>
+  <!-- ============================== -->
+  <!-- PÁGINA 2: CARTA CON CORAZÓN    -->
+  <!-- ============================== -->
+  <section id="pagina-corazon" class="pagina">
+    <div id="carta-grande" class="carta-grande">
+      <!-- Decoración superior -->
+      <div class="decoracion-superior">✦ Con Amor ✦</div>
+      <!-- Corazón que late y se puede presionar -->
+      <button id="boton-corazon" class="boton-corazon">
+        <svg class="icono-corazon-grande" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+      </button>
+      <p class="texto-instruccion">Tocá el corazón 💗</p>
+      <!-- Decoración inferior -->
+      <div class="decoracion-inferior">~ Para siempre ~</div>
+    </div>
+    <!-- Animación de corazón dividiéndose -->
+    <div id="corazon-split" class="corazon-split oculto">
+      <div class="mitad-izquierda">🌼💗🌼🧚🏼✨💖💗💖💝💖💗🧚🏼🌼🌼🧚🏼✨💖💗💖💝💖💗</div>
+      <div class="mitad-derecha">🌼🌼🧚🏼✨💖💗💖💝💖💗🧚🏼🌼🌼🧚🏼✨💖💗💖💝💖💗💗</div>
+    </div>
+  </section>
+  <!-- ============================== -->
+  <!-- PÁGINA 3: DOS CARTITAS          -->
+  <!-- ============================== -->
+  <section id="pagina-cartas" class="pagina">
+    <h1 class="titulo-cursivo titulo-elegir">Elegí una carta</h1>
+    <div class="contenedor-cartas">
+      <!-- Carta izquierda: La Última Carta -->
+      <div class="cartita cartita-rosa" data-tipo="ultima">
+        <div class="icono-carta">📜</div>
+        <h2 class="titulo-cartita">Mi ultima Carta</h2>
+        <div class="corazon-mini">💗</div>
+        <div class="decoracion-cartita">~ Abrí con amor ~</div>
+      </div>
+      <!-- Carta derecha: Carta de Compromiso -->
+      <div class="cartita cartita-dorada" data-tipo="compromiso">
+        <div class="icono-carta">💑</div>
+        <h2 class="titulo-cartita">Mi carta para elegirnos</h2>
+        <div class="corazon-mini">💗</div>
+        <div class="decoracion-cartita">~ Promesa eterna ~</div>
+      </div>
+    </div>
+  </section>
+  <!-- ============================== -->
+  <!-- DIÁLOGO DE CONTRASEÑA           -->
+  <!-- ============================== -->
+  <div id="dialogo-password" class="dialogo-overlay oculto">
+    <div class="dialogo-contenido">
+      <h3 id="dialogo-titulo" class="titulo-dialogo"></h3>
+      <p class="subtitulo-dialogo">Ingresá la contraseña para abrir esta carta</p>
+      <form id="form-carta" class="formulario">
+        <input type="password" id="input-carta" placeholder="Contraseña..." class="campo-texto campo-centrado" />
+        <p id="error-carta" class="mensaje-error oculto">Contraseña incorrecta 💔</p>
+        <button type="submit" class="boton-principal">Abrir Carta 💌</button>
+      </form>
+      <button id="cerrar-dialogo" class="boton-cerrar">✕</button>
+    </div>
+  </div>
+  <!-- ============================== -->
+  <!-- PÁGINA 4: CONTENIDO DE CARTA    -->
+  <!-- ============================== -->
+  <section id="pagina-contenido" class="pagina">
+    <div class="carta-contenido">
+      <!-- Botón volver -->
+      <button id="boton-volver" class="boton-volver">← Volver</button>
+      <!-- Corazón decorativo -->
+      <div class="corazon-titulo">💗</div>
+      <h1 id="contenido-titulo" class="titulo-cursivo titulo-carta"></h1>
+      <!-- Texto de la carta -->
+      <div id="contenido-texto" class="texto-carta"></div>
+      <!-- Decoración final -->
+      <div class="decoracion-final">✦ Con todo mi amor ✦</div>
+    </div>
+  </section>
+  <!-- ============================== -->
+<!-- AVISO: SOLO UNA CARTA          -->
+<!-- ============================== -->
+<div id="aviso-una-carta" class="dialogo-overlay oculto">
+  <div class="dialogo-contenido">
+    <h3 class="titulo-dialogo">Antes de elegir 💌</h3>
+
+    <p class="subtitulo-dialogo">
+      Solo vas a poder abrir<br>
+      <strong>una sola carta</strong>.<br>
+      Elegí con el corazón ❤️
+    </p>
+
+    <button id="boton-aviso" class="boton-principal">
+      Aceptar 💕
+    </button>
+  </div>
+</div>
+<div id="aviso-ultima-carta" class="dialogo-overlay oculto">
+  <div class="dialogo-contenido">
+    <h3 class="titulo-dialogo">Un momento 💌</h3>
+
+    <p class="subtitulo-dialogo">
+      Estás por abrir<br>
+      <strong>La Última Carta</strong>.<br>
+      Leela despacio y con el corazón ❤️
+    </p>
+
+    <button id="boton-aviso-ultima" class="boton-principal">
+      Aceptar 💕
+    </button>
+  </div>
+</div>
+  <!-- ============================== -->
+<!-- AVISO: CARTA DE COMPROMISO           -->
+<!-- ============================== -->
+<div id="aviso-compromiso" class="dialogo-overlay oculto">
+  <div class="dialogo-contenido">
+    <h3 class="titulo-dialogo">Amor verdadero 💍</h3>
+
+    <p class="subtitulo-dialogo">
+      Esta carta habla de<br>
+      <strong>elegirse todos los días</strong>,<br>
+      incluso cuando no es fácil ❤️
+    </p>
+
+    <button id="boton-aviso-compromiso" class="boton-principal">
+      Aceptar 💖
+    </button>
+  </div>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
